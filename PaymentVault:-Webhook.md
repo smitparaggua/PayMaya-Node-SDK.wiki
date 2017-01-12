@@ -22,7 +22,7 @@ See [Payment Vault: List Webhooks Reference]
 for the returned object.
 
 
-## Retrieve Webhook
+## Retrieving Webhook
 ```javascript
 paymentVault.webhook.list(<webhook_id>)
 ```
@@ -32,7 +32,7 @@ See [Payment Vault: Retrieve Webhook Reference]
 for the returned object.
 
 
-## Update Webhook
+## Updating Webhook
 ```javascript
 var updates = {
   name: 'CHECKOUT_SUCCESS',
@@ -46,11 +46,11 @@ See [Payment Vault: Update Webhook Reference]
 for the returned object.
 
 
-## Delete Webhook
+## Deleting Webhook
 ```javascript
 paymentVault.webhook.destroy(<webhook_id>)
 ```
 
-See [Payment Vault: Retrieve Webhook Reference]
+See [Payment Vault: Delete Webhook Reference]
 (https://developers.paymaya.com/docs/e/payments#/reference/webhooks/webhook-endpoints/delete-webhook)
 for the returned object.
