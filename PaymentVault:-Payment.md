@@ -37,11 +37,19 @@ paymentVault.payment.create({
 });
 ```
 
-See [Payment Vault: Card Vault Payments](https://developers.paymaya.com/docs/e/payments#/reference/card-vault/payments/create) for the returned object.
+See [Payment Vault: Card Vault Payment Reference](https://developers.paymaya.com/docs/e/payments#/reference/card-vault/payments/create) for the returned object.
 
 ## Retrieving Payment
 ```javascript
 paymentVault.payment.retrieve(<payment_id>);
 ```
 
-See [Payment Vault: Retrieve Payment](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/payments/get) for the returned object.
+See [Payment Vault: Retrieve Payment Reference](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/payments/get) for the returned object.
+
+
+## Void Payment
+```javascript
+paymentVault.payment.void(<payment_id>, <reason>);
+```
+
+See [PaymentVault: Void Payment Reference](http://developers.paymaya.com/docs/e/payments#/reference/void-payment/void-endpoint/void-payment) for the returned object.
