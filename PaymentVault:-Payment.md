@@ -5,7 +5,6 @@ Another way is by referencing a saved customer card.
 ### One Time Payment (OTP)
 This requires providing a payment token and buyer information.
 ```javascript
-var paymentVault = require('paymaya-node-sdk').initPaymentVault(...)
 paymentVault.payment.create({
   paymentTokenId: <payment_token_id>,
   totalAmount: { amount: 100, currency: 'PHP' },
@@ -31,7 +30,6 @@ See [Payment Vault OTP Reference](https://developers.paymaya.com/docs/e/payments
 
 ### Payment with Vaulted Card
 ```javascript
-var paymentVault = require('paymaya-node-sdk').initPaymentVault(...)
 paymentVault.payment.create({
   customerId: <customer_id>,
   cardId: <card_token_id>,
@@ -40,3 +38,10 @@ paymentVault.payment.create({
 ```
 
 See [Payment Vault: Card Vault Payments](https://developers.paymaya.com/docs/e/payments#/reference/card-vault/payments/create) for the returned object.
+
+## Retrieving Payment
+```javascript
+paymentVault.payment.retrieve(<payment_id>);
+```
+
+See [Payment Vault: Retrieve Payment](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/payments/get) for the returned object.
