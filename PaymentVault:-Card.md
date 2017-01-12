@@ -1,7 +1,7 @@
 ## Vaulting a Card
 Registers a card to a customer.
 ```javascript
-paymentVault.card.create(<customer_id>, {
+var customerDetails = {
   paymentTokenId: <payment_token_id>,
   isDefault: true,
   redirectUrl: {
@@ -9,7 +9,8 @@ paymentVault.card.create(<customer_id>, {
     failure: 'http://shop.server.com/failure?id=123',
     cancel: 'http://shop.server.com/cancel?id=123'
   }
-});
+};
+paymentVault.card.create(<customer_id>, customerDetails);
 ```
 `customer_id` will be registered as the owner of the card and `payment_token_id` is the payment
 token that points to the card details. `redirectUrl` will be used as target endpoints after
@@ -42,9 +43,8 @@ for the returned object.
 
 ## Update Card
 ```javascript
-paymentVault.card.update(<customer_id>, <card_id>, {
-  isDefault: true
-})
+var updates = { isDefault: true };
+paymentVault.card.update(<customer_id>, <card_id>, updates)
 ```
 
 See [Payment Vault: Update Card Reference]
