@@ -4,10 +4,10 @@ Another way is by referencing a saved customer card.
 
 ### One Time Payment
 This requires providing a payment token and buyer information.
-```
+```javascript
 var paymentVault = require('paymaya-node-sdk').initPaymentVault(...)
 paymentVault.payment.create({
-  paymentTokenId: tokenId,
+  paymentTokenId: <payment_token_id>,
   totalAmount: { amount: 100, currency: 'PHP' },
   buyer: {
     firstName: 'Ysa',
@@ -27,3 +27,14 @@ paymentVault.payment.create({
 ```
 
 See [Payment Vault API](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/paymenttokens/create-payment) for the returned object.
+
+
+### Payment with Vaulted Card
+```javascript
+var paymentVault = require('paymaya-node-sdk').initPaymentVault(...)
+paymentVault.payment.create({
+  customerId: <customer_id>,
+  cardId: <card_token_id>,
+  totalAmount: { amount: 150, currency: 'PHP' }
+});
+```
