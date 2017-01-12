@@ -29,7 +29,7 @@ for the returned object
 
 ## Retrieving Subscriptions
 ```javascript
-paymentVault.subscription.list(<subscription_id>)
+paymentVault.subscription.retrieve(<subscription_id>)
 ```
 
 See [Payment Vault: Retrieve Subscription Reference]

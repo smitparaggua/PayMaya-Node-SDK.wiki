@@ -24,7 +24,7 @@ for the returned object.
 
 ## Retrieving Webhook
 ```javascript
-paymentVault.webhook.list(<webhook_id>)
+paymentVault.webhook.retrieve(<webhook_id>)
 ```
 
 See [Payment Vault: Retrieve Webhook Reference]
