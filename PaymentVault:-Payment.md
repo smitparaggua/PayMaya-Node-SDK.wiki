@@ -29,6 +29,7 @@ See [Payment Vault OTP Reference](https://developers.paymaya.com/docs/e/payments
 
 
 ### Payment with Vaulted Card
+This requires providing a customer ID and card token ID (no payment token ID and buyer information).
 ```javascript
 paymentVault.payment.create({
   customerId: <customer_id>,
