@@ -7,3 +7,5 @@ paymentVault.paymentToken.create({
   cvc: '111'	
 })
 ```
+
+See [Create Payment Token API](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/paymenttokens/create) for the returned object.
