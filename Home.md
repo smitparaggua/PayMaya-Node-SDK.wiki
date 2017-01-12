@@ -1,11 +1,11 @@
 ## Contents
 * Payment Vault
   * [Payment Token](./PaymentVault:-Payment-Token)
-    * create(cardDetails)
+    * [create(cardDetails)](./PaymentVault:-Payment-Token#creating-payment-tokens)
   * [Payment](./PaymentVault:-Payment)
-    * create(paymentDetails)
-    * retrieve(paymentId)
-    * void(paymentId, reason)
+    * [create(paymentDetails)](./PaymentVault:-Payment#creating-payment)
+    * [retrieve(paymentId)](./PaymentVault:-Payment#retrieving-payment)
+    * [void(paymentId, reason)](./PaymentVault:-Payment#void-payment)
   * [Customer](./PaymentVault:-Customer)
     * create(customerDetails)
     * retrieve(customerId)
