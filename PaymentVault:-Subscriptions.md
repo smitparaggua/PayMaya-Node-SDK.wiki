@@ -2,12 +2,12 @@
 Used to create a subscription plan.
 ```javascript
 var subscriptionDetails = {
-  "description": "Test subscription",
-  "interval": "DAY",  // accepted values: 'DAY', 'MONTH', 'YEAR'
-  "intervalCount": 1,
-  "startDate": "2016-07-07",
-  "endDate": null,
-  "totalAmount": { "amount": 100, "currency": "PHP" }
+  description: 'Test subscription',
+  interval: 'DAY',  // accepted values: 'DAY', 'MONTH', 'YEAR'
+  intervalCount: 1,
+  startDate: '2016-07-07',
+  endDate: null,
+  totalAmount: { 'amount': 100, 'currency': 'PHP' }
 };
 paymentVault.subscription.create(<customer_id>, <card_token_id>, subscriptionDetails)
 ```
