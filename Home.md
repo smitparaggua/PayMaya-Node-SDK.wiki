@@ -1,8 +1,8 @@
 ## Contents
 * Payment Vault
-  * [Payment Token](./PaymentVault:-Payment-Token.md)
+  * [Payment Token](PaymentVault:-Payment-Token)
     * create(cardDetails)
-  * [Payment](./PaymentVault:-Payment.md)
+  * [Payment](./PaymentVault:-Payment)
     * create(paymentDetails)
     * retrieve(paymentId)
     * void(paymentId, reason)
