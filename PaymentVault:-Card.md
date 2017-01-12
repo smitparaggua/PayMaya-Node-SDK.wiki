@@ -58,5 +58,5 @@ paymentVault.card.destroy(<customer_id>, <card_id>)
 ```
 
 See [Payment Vault: Delete Card Reference]
-(https://developers.paymaya.com/docs/e/payments#/reference/card-vault/cards/update-card)
+(https://developers.paymaya.com/docs/e/payments#/reference/card-vault/cards/delete-card)
 for the returned object.
