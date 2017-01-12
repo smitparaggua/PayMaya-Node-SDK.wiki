@@ -2,7 +2,7 @@
 There are two ways to create a payment. One Time Payment is used for payments using an unsaved card.
 Another way is by referencing a saved customer card.
 
-### One Time Payment
+### One Time Payment (OTP)
 This requires providing a payment token and buyer information.
 ```javascript
 var paymentVault = require('paymaya-node-sdk').initPaymentVault(...)
@@ -26,7 +26,7 @@ paymentVault.payment.create({
 });
 ```
 
-See [Payment Vault API](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/paymenttokens/create-payment) for the returned object.
+See [Payment Vault OTP Reference](https://developers.paymaya.com/docs/e/payments#/reference/tokenized-payments/paymenttokens/create-payment) for the returned object.
 
 
 ### Payment with Vaulted Card
@@ -38,3 +38,5 @@ paymentVault.payment.create({
   totalAmount: { amount: 150, currency: 'PHP' }
 });
 ```
+
+See [Payment Vault: Card Vault Payments](https://developers.paymaya.com/docs/e/payments#/reference/card-vault/payments/create) for the returned object.
