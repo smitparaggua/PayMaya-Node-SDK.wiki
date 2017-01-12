@@ -33,7 +33,7 @@ for the returned object.
 
 ## Retrieve Card
 ```javascript
-paymentVault.card.retrieve(<customer_id>, <card_id>)
+paymentVault.card.retrieve(<customer_id>, <card_token_id>)
 ```
 
 See [Payment Vault: Retrieve Customer Card Reference]
@@ -44,7 +44,7 @@ for the returned object.
 ## Update Card
 ```javascript
 var updates = { isDefault: true };
-paymentVault.card.update(<customer_id>, <card_id>, updates)
+paymentVault.card.update(<customer_id>, <card_token_id>, updates)
 ```
 
 See [Payment Vault: Update Card Reference]
@@ -54,7 +54,7 @@ for the returned object.
 
 ## Delete Card
 ```javascript
-paymentVault.card.destroy(<customer_id>, <card_id>)
+paymentVault.card.destroy(<customer_id>, <card_token_id>)
 ```
 
 See [Payment Vault: Delete Card Reference]
