@@ -1,7 +1,7 @@
-Creating Payment Tokens
-```
+## Creating Payment Tokens
+```javascript
 paymentVault.paymentToken.create({	
-  number: '5123456789012346',
+  number: '5123456789012346', // card number
   expMonth: '05',
   expYear: '2017',
   cvc: '111'	
